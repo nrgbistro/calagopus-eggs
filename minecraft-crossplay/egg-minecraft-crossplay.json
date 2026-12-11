@@ -10,7 +10,7 @@
 	"description": "Paper with Geyser, Floodgate, ViaVersion and MCXboxBroadcast. Bedrock connects over NetherNet; every start refreshes plugins from checksum-verified official downloads and keeps the current jars if anything fails.",
 	"features": ["eula", "java_version", "pid_limit"],
 	"docker_images": {
-		"Java 25": "ghcr.io/pterodactyl/yolks:java_25@sha256:49181f05f6ad6de4009c287a44b3a34ff4759f638f120354a835622308f5da39"
+		"Java 25": "ghcr.io/pterodactyl/yolks:java_25"
 	},
 	"file_denylist": [],
 	"startup": "bash ./start-minecraft.sh",

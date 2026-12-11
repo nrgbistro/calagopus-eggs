@@ -286,6 +286,9 @@ upgraded world with it. To go back across versions, restore a backup taken befor
 
 ### Updating the Java runtime
 
+Use the `ghcr.io/pterodactyl/yolks:java_25` tag in Calagopus. Wings splits image
+references at the last colon when pulling, which breaks digest references.
+
 After publishing a Java image change, sync the repository and update the installed egg.
 If you are switching to the official Pterodactyl image for the first time, reinstall the launcher
 using the steps below before starting the server with the new image. The old launcher expects
